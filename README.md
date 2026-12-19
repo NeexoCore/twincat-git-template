@@ -51,3 +51,7 @@ From [Infosys Source Control](https://infosys.beckhoff.com/content/1033/tc3_sour
 ---
 
 Maintained by [neexo ApS](https://www.neexo.dk/en).
+
+We develop PLC and motion control software in TwinCAT 3, integrate EtherCAT devices and test machine sequences during virtual commissioning.
+
+[Explore our Beckhoff engineering services →](https://www.neexo.dk/en/beckhoff-twincat)
