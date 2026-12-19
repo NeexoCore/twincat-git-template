@@ -6,9 +6,8 @@
 *.library binary
 *.compiled-library binary
 
-# Stop Git for explicit resolution instead of silent text auto-merging.
-# Beckhoff Infosys warns that automatic merging can cause loss of PLC objects
-# and recommends resolving conflicts with TwinCAT Project Compare (TcProjectCompare).
+# No automatic text merge: Beckhoff Infosys warns that automatic merging can
+# lose PLC objects. Resolve conflicts with TcProjectCompare.
 # TwinCAT project and configuration XML files
 *.tsproj -merge
 *.plcproj -merge
@@ -25,7 +24,7 @@
 *.TcVMO -merge
 *.TcGTLO -merge
 
-# TwinCAT Safety files (never auto-merge)
+# TwinCAT Safety files
 *.splcproj -merge
 *.sal -merge
 *.sds -merge

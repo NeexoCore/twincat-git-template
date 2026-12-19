@@ -37,7 +37,7 @@ LineIDs.dbg.bak
 *.tmcRefac
 
 # -----------------------------------------------------------------------------
-# TwinCAT project backup and merge-backup files (official Infosys)
+# TwinCAT project backup and merge-backup files (official Infosys, kept 1:1)
 # -----------------------------------------------------------------------------
 *.tsproj.bak
 *.tsproj.b?k
@@ -65,10 +65,12 @@ LineIDs.dbg.bak
 **/_Deployment/
 **/_Repository/
 
-# Optional: re-include a specific custom or third-party library folder inside
-# _Libraries/ when needed:
-# !/**/_Libraries/<library-folder>/
-# !/**/_Libraries/<library-folder>/**
+# Optional: to track one library folder inside _Libraries/, uncomment all four
+# lines (Git cannot re-include a path whose parent directory is ignored):
+# !**/_Libraries/
+# **/_Libraries/*
+# !**/_Libraries/<library-folder>/
+# !**/_Libraries/<library-folder>/**
 
 # -----------------------------------------------------------------------------
 # Visual Studio / TwinCAT XAE Shell user and build files
