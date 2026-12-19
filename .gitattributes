@@ -1,0 +1,31 @@
+# Beckhoff TwinCAT 3.1 (Build 4024 & 4026) .gitattributes
+# Keep original line endings on all files (no Git line-ending conversion)
+* -text
+
+# Binary TwinCAT library packages
+*.library binary
+*.compiled-library binary
+
+# Stop Git for explicit resolution instead of silent text auto-merging.
+# Beckhoff Infosys warns that automatic merging can cause loss of PLC objects
+# and recommends resolving conflicts with TwinCAT Project Compare (TcProjectCompare).
+# TwinCAT project and configuration XML files
+*.tsproj -merge
+*.plcproj -merge
+*.xti -merge
+*.tmc -merge
+
+# TwinCAT PLC object XML files
+*.TcPOU -merge
+*.TcGVL -merge
+*.TcDUT -merge
+*.TcIO -merge
+*.TcTTO -merge
+*.TcVis -merge
+*.TcVMO -merge
+*.TcGTLO -merge
+
+# TwinCAT Safety files (never auto-merge)
+*.splcproj -merge
+*.sal -merge
+*.sds -merge

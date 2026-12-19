@@ -1,0 +1,114 @@
+# =============================================================================
+# Beckhoff TwinCAT 3.1 (Build 4024 & 4026) .gitignore
+# Maintained by neexo ApS (https://www.neexo.dk/en)
+#
+# Based on Beckhoff Information System (tc3_sourcecontrol) and official
+# Beckhoff GitHub sample repositories.
+#
+# Notes:
+# - _Config/ is intentionally NOT ignored (holds Independent Project Files .xti).
+# - TwinCAT Safety files (.splcproj, .sal, .sds, TargetSystemConfig.xml, etc.)
+#   are intentionally NOT ignored.
+# - *.sln is intentionally NOT ignored by default (see README.md).
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# TwinCAT PLC build, backup, and runtime artifacts (official Infosys)
+# -----------------------------------------------------------------------------
+*.plcproj.bak
+*.plcproj.orig
+*.tpy
+*.tclrs
+*.library
+*.compiled-library
+*.compileinfo
+*.asm
+*.core
+LineIDs.dbg
+LineIDs.dbg.bak
+
+# -----------------------------------------------------------------------------
+# TwinCAT C++ and shared data types (official Infosys)
+# WARNING: Ignoring *.tmc is ONLY safe for plain PLC projects.
+# If you use shared data types (via TMC), TwinCAT C++, or TcCOM modules,
+# comment out *.tmc below so the TMC file stays tracked in Git.
+# -----------------------------------------------------------------------------
+*.tmc
+*.tmcRefac
+
+# -----------------------------------------------------------------------------
+# TwinCAT project backup and merge-backup files (official Infosys)
+# -----------------------------------------------------------------------------
+*.tsproj.bak
+*.tsproj.b?k
+*.tsproj.orig
+*.xti.bak
+*.xti.bk?
+*.xti.orig
+*.xtv.bak
+*.xtv.bk?
+*.xt?.bk?
+*.xt?.orig
+
+# -----------------------------------------------------------------------------
+# TwinCAT Multiuser metadata (official Infosys)
+# -----------------------------------------------------------------------------
+**/.TcGit/
+
+# -----------------------------------------------------------------------------
+# TwinCAT generated folders (official Infosys)
+# -----------------------------------------------------------------------------
+**/_Boot/
+**/_CompileInfo/
+**/_Libraries/
+**/_ModuleInstall/
+**/_Deployment/
+**/_Repository/
+
+# Optional: re-include a specific custom or third-party library folder inside
+# _Libraries/ when needed:
+# !/**/_Libraries/<library-folder>/
+# !/**/_Libraries/<library-folder>/**
+
+# -----------------------------------------------------------------------------
+# Visual Studio / TwinCAT XAE Shell user and build files
+# -----------------------------------------------------------------------------
+**/.vs/
+*.~u
+*.project.~u
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# -----------------------------------------------------------------------------
+# Optional: TwinCAT 3.1 Build 4026 bookmarks file
+# Uncomment if "Write Bookmarks to File" is enabled in PLC project properties
+# and you do not want personal bookmarks tracked in Git.
+# -----------------------------------------------------------------------------
+# *.bookmarks
+
+# -----------------------------------------------------------------------------
+# Optional: TwinCAT HMI (TE2000 / TF2000)
+# Patterns verified in Beckhoff Infosys and official Beckhoff HMI sample repos
+# (TE2000_Client_Samples and TF2000_Server_Samples).
+# Uncomment the lines below if your solution includes a TwinCAT HMI project.
+# -----------------------------------------------------------------------------
+# **/.engineering_servers/
+# **/.hmiframework/
+# **/json-schema.org/
+# **/json.schemastore.org/
+# **/Packages/
+# **/node_modules/
+
+# -----------------------------------------------------------------------------
+# Optional: TwinCAT archive exports (verified in Beckhoff/TF7xxx_Samples)
+# Uncomment if you do not want exported TwinCAT archive packages committed.
+# -----------------------------------------------------------------------------
+# *.tnzip
+# *.tpzip
+# *.tszip
